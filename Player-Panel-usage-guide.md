@@ -24,8 +24,8 @@ The video can be paused by using one of the following:
 * **POINTER**: Pressing **ENTER** while the cursor is active will pause or play the video.
 * **BUTTON**: Pressing **ENTER** while the cursor is inactive will also pause or play the video.
 
-The video can be skipped forward or backward by using the following:
-* **RIGHT button**: Skips the video 15s forward.
+The video can be skipped forwards or backwards by using the following:
+* **RIGHT button**: Skips the video 15s forwards.
 * **LEFT button**: Unwinds the video 15s backwards.
 
 ## UI visibility
