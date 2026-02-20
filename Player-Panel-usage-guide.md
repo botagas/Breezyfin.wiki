@@ -21,8 +21,8 @@ This means that you can immediately press **ENTER** on the remote to trigger the
 
 ## Pause and Forward/Backward behavior
 The video can be paused by using one of the following:
-* **POINTER**: Pressing Enter while the cursor is active will pause or play the video.
-* **BUTTON**: Pressing Enter while the cursor is inactive will also pause or play the video.
+* **POINTER**: Pressing **ENTER** while the cursor is active will pause or play the video.
+* **BUTTON**: Pressing **ENTER** while the cursor is inactive will also pause or play the video.
 
 The video can be skipped forward or backward by using the following:
 * **RIGHT button**: Skips the video 15s forward.
