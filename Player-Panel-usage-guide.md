@@ -14,7 +14,7 @@ Only when all elements have been closed, will the **BACK** button finally exit t
 
 ## Skip Intro / Play Next
 **Skip Intro / Play Next** overlays in the top right work as follows:
-* Depending on the user settings, it will appear on identified segments or fallback to 60s to the end of the video.
+* Depending on the user settings, it will appear on identified segments (Intro/Credits) or fallback to 60s to the end of the video (Credits only).
 * Button for skip / play next will be auto-focused upon rendering.
 
 This means that you can immediately press **ENTER** on the remote to trigger the skip / play buttons. 
