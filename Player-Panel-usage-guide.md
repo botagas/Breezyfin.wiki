@@ -8,7 +8,7 @@ While it is made to be intuitive, it can help knowing when certain behavior is t
 * An open pop-up is open.
 * UI is not hidden.
 
-If UI is visible or a pop-up is present, then it is closed by using the Back button on the remote.
+If UI is visible or a pop-up is present, then it is closed by using the **BACK** button on the remote.
 
 Only when all elements have been closed, will the **BACK** button finally exit the Player as intended.
 
