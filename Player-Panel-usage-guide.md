@@ -24,11 +24,15 @@ The video can be paused by using one of the following:
 * **POINTER**: Pressing **ENTER** while the cursor is active will pause or play the video.
 * **BUTTON**: Pressing **ENTER** while the cursor is inactive will also pause or play the video.
 
+> [!NOTE]
+>
+> It will only be paused if UI is hidden.
+
 The video can be skipped forwards or backwards by using the following:
 * **RIGHT button**: Skips the video 15s forwards.
 * **LEFT button**: Unwinds the video 15s backwards.
 
 ## UI visibility
 UI can be hidden or unhidden using the following methods:
-* **Hide**: Press **UP** or **DOWN** buttons to unhide the UI
-* **Unhide**: Press the **BACK** button to hide the UI
+* **Unhide**: Press **UP** or **DOWN** buttons to unhide the UI
+* **Hide**: Press the **BACK** button to hide the UI
