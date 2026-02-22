@@ -26,7 +26,7 @@ The video can be paused by using one of the following:
 
 > [!NOTE]
 >
-> It will only be paused if UI is hidden.
+> Playback will only be paused if UI is hidden.
 
 The video can be skipped forwards or backwards by using the following:
 * **RIGHT button**: Skips the video 15s forwards.
